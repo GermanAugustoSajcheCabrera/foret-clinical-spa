@@ -2,8 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://foretclinicalspa.com/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-02</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://foretclinicalspa.com/faciales/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foretclinicalspa.com/corporales/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foretclinicalspa.com/fotodepilacion/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foretclinicalspa.com/relajacion/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foretclinicalspa.com/celluma/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
