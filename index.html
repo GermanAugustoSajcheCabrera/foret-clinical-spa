@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forét Clinical Spa | La ciencia detrás de la belleza · Chimaltenango</title>
+<meta name="description" content="Forét Clinical Spa en Chimaltenango: tratamientos faciales, corporales, fotodepilación y relajación con diagnóstico personalizado y tecnología de vanguardia. Agenda tu cita por WhatsApp.">
+<meta name="theme-color" content="#34432E">
+<meta property="og:title" content="Forét Clinical Spa · Chimaltenango">
+<meta property="og:description" content="Una piel más sana, un cuerpo más ligero y una mente más tranquila. Agenda tu cita por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://foretclinicalspa.com/">
+<link rel="canonical" href="https://foretclinicalspa.com/">
+<meta property="og:locale" content="es_GT">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 130'%3E%3Crect width='100' height='130' rx='18' fill='%2334432E'/%3E%3Cpath d='M50 12C33 27 16 46 16 70c0 20 15 33 34 33s34-13 34-33C84 46 67 27 50 12Z' fill='none' stroke='%23F3F0E8' stroke-width='5'/%3E%3Cpath d='M50 32v86M50 55l-12-10M50 55l12-10M50 76l-18-16M50 76l18-16' fill='none' stroke='%23F3F0E8' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"DaySpa","name":"Forét Clinical Spa","url":"https://foretclinicalspa.com/","telephone":"+502 7777-2567","email":"foretclinicalspa@gmail.com",
+"address":{"@type":"PostalAddress","streetAddress":"7ma calle, Quinta Los Aposentos, zona 1, frente al Estadio Municipal","addressLocality":"Chimaltenango","addressCountry":"GT"},
+"openingHours":"Mo-Sa 08:00-17:00","priceRange":"Q250 - Q2,500",
+"sameAs":["https://www.instagram.com/foretclinicalspa","https://www.facebook.com/share/1FWqrQRBSE/","https://www.tiktok.com/@foretclinicalspa"]}
+</script>
+<style>
+:root{
+  --cream:#F3F0E8; --sand:#E7E2D4; --stone:#D8D1BE; --sage:#A9B394; --olive:#5B6B45;
+  --forest:#34432E; --deep:#253022; --ink:#2A2F24; --muted:#6B6F62; --line:rgba(42,47,36,.14);
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Montserrat",system-ui,sans-serif;
+  --r:18px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);font-weight:400;color:var(--ink);background:var(--cream);line-height:1.65;font-size:15.5px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;color:var(--olive)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.005em}
+h2{font-size:clamp(34px,4.6vw,54px)}
+h2 em,h1 em{font-style:italic;font-weight:400}
+.lead{color:var(--muted);font-size:16.5px;max-width:560px}
+section{padding:110px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;transition:.25s;cursor:pointer;border:1px solid transparent}
+.btn-primary{background:var(--forest);color:var(--cream)}
+.btn-primary:hover{background:var(--deep);transform:translateY(-1px)}
+.btn-light{background:var(--cream);color:var(--forest)}
+.btn-light:hover{background:#fff}
+.btn-ghost{border-color:currentColor}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:17px;height:17px}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:.3s}
+header .bar{display:flex;align-items:center;justify-content:space-between;height:78px}
+header.scrolled{background:rgba(243,240,232,.94);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.brand img{height:50px;width:auto}
+.brand .l-dark{display:none}
+header.scrolled .brand .l-dark{display:block}
+header.scrolled .brand .l-light{display:none}
+nav.main{display:flex;gap:34px;align-items:center}
+nav.main a{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--cream);opacity:.9}
+nav.main a:hover{opacity:1}
+header.scrolled nav.main a{color:var(--ink)}
+nav.main .btn{padding:11px 20px;font-size:11.5px}
+header:not(.scrolled) nav.main .btn{background:var(--cream);color:var(--forest)}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--cream)}
+header.scrolled .menu-btn{color:var(--ink)}
+.menu-btn svg{width:26px;height:26px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);padding:0 0 84px;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,33,23,.55) 0%,rgba(26,33,23,.15) 35%,rgba(26,33,23,.75) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero .eyebrow{color:var(--stone)}
+.hero h1{font-size:clamp(46px,7.4vw,96px);margin:18px 0 22px;max-width:860px}
+.hero p{max-width:520px;font-size:17px;opacity:.92;margin-bottom:34px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.promo-pill{display:inline-flex;align-items:center;gap:10px;background:rgba(243,240,232,.14);border:1px solid rgba(243,240,232,.35);backdrop-filter:blur(6px);padding:8px 16px 8px 8px;border-radius:999px;font-size:12.5px;margin-bottom:6px}
+.promo-pill b{background:var(--cream);color:var(--forest);border-radius:999px;padding:4px 10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+
+/* pillars */
+.pillars{padding:0;background:var(--forest);color:var(--cream)}
+.pillars .grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.pillar{padding:46px 34px;border-right:1px solid rgba(243,240,232,.14);display:flex;gap:18px;align-items:flex-start}
+.pillar:last-child{border-right:0}
+.pillar svg{flex:none;width:34px;height:34px;color:var(--sage)}
+.pillar h3{font-size:25px;margin-bottom:6px}
+.pillar p{font-size:14px;opacity:.78}
+
+/* holiday */
+.holiday{background:var(--deep);color:var(--cream);position:relative;overflow:hidden}
+.holiday .leaf-bg{position:absolute;right:-120px;top:-60px;width:520px;opacity:.06;pointer-events:none}
+.hol-head{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;margin-bottom:70px}
+.hol-head .eyebrow{color:var(--sage)}
+.hol-head h2{font-size:clamp(44px,6.4vw,82px);margin:14px 0 22px;text-transform:uppercase;letter-spacing:.02em;font-weight:400}
+.hol-head h2 span{display:block;font-size:.5em;letter-spacing:.18em}
+.hol-head p{opacity:.82;max-width:470px}
+.validity{display:inline-flex;gap:10px;align-items:center;margin-top:26px;font-size:13px;border-top:1px solid rgba(243,240,232,.2);padding-top:18px;color:var(--stone)}
+.hol-photo{border-radius:220px 220px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;max-height:560px;justify-self:end;width:100%;max-width:430px}
+.hol-photo img{width:100%;height:100%;object-fit:cover}
+.exp-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.exp{grid-column:span 2;background:rgba(243,240,232,.05);border:1px solid rgba(243,240,232,.12);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.exp:nth-child(4),.exp:nth-child(5){grid-column:span 3}
+.exp:hover{background:rgba(243,240,232,.09);transform:translateY(-3px)}
+.exp .ph{position:relative;aspect-ratio:16/11;overflow:hidden}
+.exp:nth-child(4) .ph,.exp:nth-child(5) .ph{aspect-ratio:16/9}
+.exp .ph img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.exp:hover .ph img{transform:scale(1.04)}
+.badge{position:absolute;top:14px;left:14px;background:var(--cream);color:var(--forest);font-size:11px;font-weight:600;letter-spacing:.1em;padding:6px 12px;border-radius:999px;text-transform:uppercase}
+.exp .num{position:absolute;bottom:12px;right:16px;font-family:var(--serif);font-size:46px;line-height:1;color:var(--cream);text-shadow:0 2px 14px rgba(0,0,0,.4)}
+.exp .body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+.exp h3{font-size:27px;margin-bottom:4px}
+.exp .tags{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin-bottom:16px}
+.price-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.price-row .now{font-family:var(--serif);font-size:40px;line-height:1}
+.price-row s{opacity:.55;font-size:14px}
+.price-row .save{font-size:12px;color:var(--sage)}
+.exp .with{font-size:13.5px;opacity:.75;margin-bottom:14px}
+.exp details{border-top:1px solid rgba(243,240,232,.14);padding-top:12px;margin-bottom:16px;font-size:13.5px}
+.exp summary{cursor:pointer;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+.exp summary::-webkit-details-marker{display:none}
+.exp summary::after{content:"+";font-size:18px;line-height:1}
+.exp details[open] summary::after{content:"–"}
+.exp details p{margin-top:10px;opacity:.82}
+.exp details b{font-weight:600;color:var(--stone);display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-top:10px}
+.gift-chip{display:flex;gap:8px;align-items:center;font-size:12.5px;background:rgba(169,179,148,.16);color:var(--stone);padding:8px 12px;border-radius:10px;margin-bottom:16px}
+.gift-chip svg{width:16px;height:16px;flex:none}
+.exp .btn{margin-top:auto;align-self:flex-start;padding:12px 22px;font-size:11.5px}
+.packs{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.pack{display:grid;grid-template-columns:.9fr 1.1fr;background:var(--cream);color:var(--ink);border-radius:var(--r);overflow:hidden}
+.pack .ph{min-height:100%}
+.pack .ph img{width:100%;height:100%;object-fit:cover}
+.pack .body{padding:30px 28px}
+.pack .eyebrow{font-size:10.5px}
+.pack h3{font-size:30px;margin:8px 0 6px}
+.pack p{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+.pack .price-row .now{font-size:38px;color:var(--forest)}
+.pack .price-row .save{color:var(--olive);font-weight:600}
+.pack ul{list-style:none;font-size:13.5px;margin-bottom:18px}
+.pack li{padding-left:18px;position:relative;margin-bottom:3px}
+.pack li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:1px;background:var(--olive)}
+.pack .btn{padding:12px 22px;font-size:11.5px}
+.giftcard{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;border:1px solid rgba(243,240,232,.18);border-radius:var(--r);padding:26px;background:linear-gradient(120deg,rgba(169,179,148,.12),transparent)}
+.giftcard img{border-radius:12px;width:100%;aspect-ratio:16/10;object-fit:cover}
+.giftcard h3{font-size:clamp(30px,3.4vw,42px);margin:10px 0 12px}
+.giftcard p{opacity:.82;margin-bottom:22px;max-width:440px}
+
+/* services */
+.services{background:var(--cream)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:46px;flex-wrap:wrap}
+.sec-head h2{margin-top:12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:34px;border-bottom:1px solid var(--line);padding-bottom:18px}
+.tab{background:none;border:1px solid var(--line);border-radius:999px;padding:11px 20px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;cursor:pointer;transition:.2s}
+.tab:hover{border-color:var(--olive)}
+.tab.on{background:var(--forest);border-color:var(--forest);color:var(--cream)}
+.cat-intro{display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:start}
+.cat-visual{position:sticky;top:104px;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--sand)}
+.cat-visual img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.cat-visual .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 22px 22px;background:linear-gradient(transparent,rgba(26,33,23,.8));color:var(--cream)}
+.cat-visual .cap h3{font-size:32px}
+.cat-visual .cap p{font-size:13px;opacity:.85}
+.svc-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 24px 22px;display:flex;flex-direction:column;transition:.25s}
+.svc:hover{border-color:var(--sage);box-shadow:0 14px 34px -20px rgba(52,67,46,.35)}
+.svc.wide{grid-column:1/-1}
+.svc .k{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive);font-weight:600;margin-bottom:6px}
+.svc h3{font-size:26px;margin-bottom:8px}
+.svc .d{font-size:14px;color:var(--muted);margin-bottom:14px}
+.svc .inc{font-size:13.5px;margin-bottom:14px;color:var(--ink)}
+.svc .inc span{display:inline-block;background:var(--cream);border-radius:8px;padding:4px 10px;margin:0 6px 6px 0;font-size:12.5px}
+.svc .note{font-size:12.5px;color:var(--olive);margin-bottom:14px;font-style:italic}
+.svc .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:14px;border-top:1px solid var(--line);padding-top:14px}
+.svc .prices{display:flex;flex-direction:column;gap:2px}
+.svc .p{font-family:var(--serif);font-size:28px;line-height:1.1;color:var(--forest)}
+.svc .p small{font-family:var(--sans);font-size:12px;color:var(--muted);margin-left:6px}
+.svc .p2{font-size:13px;color:var(--muted)}
+.svc .p2 b{color:var(--ink);font-weight:600}
+.link-btn{background:none;border:0;cursor:pointer;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--forest);display:inline-flex;gap:6px;align-items:center;white-space:nowrap;padding:6px 0;border-bottom:1px solid currentColor}
+.link-btn:hover{color:var(--olive)}
+
+/* tech */
+.tech{background:var(--sand)}
+.tech-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.tech-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ti{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.ti .n{font-family:var(--serif);font-size:22px;color:var(--olive)}
+.ti h3{font-size:24px;margin-bottom:4px}
+.ti p{font-size:14px;color:var(--muted)}
+.waves{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.waves span{font-size:11.5px;padding:5px 10px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+
+/* celluma */
+.celluma{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center;margin-bottom:110px}
+.cel-photo{position:relative}
+.cel-photo img{width:100%;height:auto;border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;box-shadow:0 30px 60px -30px rgba(20,20,40,.55)}
+.cel-photo .float{position:absolute;right:-22px;bottom:34px;background:var(--forest);color:var(--cream);border-radius:14px;padding:18px 20px;max-width:200px}
+.cel-photo .float b{font-family:var(--serif);font-size:38px;font-weight:500;line-height:1;display:block}
+.cel-photo .float span{font-size:12.5px;opacity:.85}
+.celluma h2{margin:14px 0 18px}
+.award{display:inline-flex;align-items:baseline;gap:8px;margin-top:14px;background:var(--forest);color:var(--cream);border-radius:999px;padding:6px 16px;font-size:12.5px}
+.award b{font-family:var(--serif);font-size:22px;font-weight:500}
+.lights{display:grid;gap:12px;margin:28px 0}
+.light{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.light .dot{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.light .dot svg{width:30px;height:18px}
+.light.red .dot{background:radial-gradient(circle at 35% 30%,#e0473b,#9c1f1a)}
+.light.blue .dot{background:radial-gradient(circle at 35% 30%,#3c3fb8,#14164f)}
+.light.ir .dot{background:linear-gradient(135deg,#e2687a,#8a54d6)}
+.light h3{font-size:22px;margin-bottom:2px}
+.light h3 small{font-family:var(--sans);font-size:11.5px;letter-spacing:.12em;color:var(--olive);margin-left:8px;font-weight:600}
+.light p{font-size:14px;color:var(--muted)}
+.cel-uses{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.cel-uses span{font-size:12.5px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.about-photo{position:relative}
+.about-photo img{width:100%;border-radius:var(--r);aspect-ratio:5/4;object-fit:cover}
+.about-photo .stamp{position:absolute;left:-26px;top:-26px;width:124px;height:124px;border-radius:50%;background:var(--cream);display:grid;place-items:center;box-shadow:0 10px 30px -14px rgba(0,0,0,.25)}
+.about-photo .stamp img{width:62px;aspect-ratio:auto;border-radius:0}
+.about h2{margin:14px 0 22px}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.mv div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.mv h3{font-size:14px;font-family:var(--sans);letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--olive);margin-bottom:10px}
+.mv p{font-family:var(--serif);font-size:22px;line-height:1.3}
+.promise{margin-top:18px;font-size:14px;color:var(--muted);border-left:2px solid var(--sage);padding-left:16px}
+
+/* booking */
+.booking{background:var(--forest);color:var(--cream);position:relative;overflow:hidden}
+.booking .leaf-bg{position:absolute;left:-140px;bottom:-120px;width:520px;opacity:.06;pointer-events:none}
+.book-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;position:relative}
+.booking .eyebrow{color:var(--sage)}
+.booking h2{margin:14px 0 20px}
+.booking .lead{color:var(--cream);opacity:.8}
+.steps{margin-top:36px;display:grid;gap:18px}
+.steps div{display:flex;gap:16px;align-items:flex-start}
+.steps b{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid rgba(243,240,232,.4);display:grid;place-items:center;font-family:var(--serif);font-size:18px;font-weight:500}
+.steps p{font-size:14px;opacity:.85;padding-top:5px}
+form.book{background:var(--cream);color:var(--ink);border-radius:22px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:18px 18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--forest)}
+.field input,.field select,.field textarea{width:100%;background:#fff;border:1px solid var(--stone);border-radius:12px;padding:14px 14px;font-size:15px;transition:.2s;appearance:none;-webkit-appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%2334432E' stroke-width='1.6'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:38px}
+.field textarea{resize:vertical;min-height:92px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--olive);box-shadow:0 0 0 3px rgba(91,107,69,.15)}
+.field .err{font-size:12px;color:#9b3b2b;min-height:0;display:none}
+.field.bad .err{display:block}
+.field.bad input,.field.bad select{border-color:#c0705f}
+form.book .btn{grid-column:1/-1;justify-content:center;padding:18px;font-size:13px;background:#25D366;color:#fff}
+form.book .btn:hover{background:#1fb457}
+form.book .fine{grid-column:1/-1;font-size:12.5px;color:var(--muted);text-align:center}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:stretch}
+.info{display:grid;gap:0}
+.info .row{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.info .row:first-of-type{border-top:1px solid var(--line)}
+.info svg{width:22px;height:22px;color:var(--olive);margin-top:3px}
+.info h3{font-size:12px;font-family:var(--sans);letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:4px;color:var(--olive)}
+.info p,.info a{font-size:15px}
+.info a:hover{color:var(--olive)}
+.socials{display:flex;gap:10px;margin-top:26px}
+.socials a{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.2s}
+.socials a:hover{background:var(--forest);color:var(--cream);border-color:var(--forest)}
+.socials svg{width:19px;height:19px}
+.map{border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--sand);position:relative}
+.map-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;padding:30px 30px 90px}
+.map-ph>svg{position:absolute;inset:0;width:100%;height:100%}
+.map-ph .pin{position:relative;width:64px;height:64px;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.4)}
+.map-ph .pin svg{width:30px;height:38px}
+.map-ph p{position:relative;background:rgba(243,240,232,.92);padding:10px 16px;border-radius:12px;font-size:13.5px}
+.map iframe{position:relative;z-index:1;width:100%;height:100%;min-height:420px;border:0;filter:saturate(.75) sepia(.12)}
+.map .btn{position:absolute;z-index:2;left:18px;bottom:18px;box-shadow:0 8px 22px -8px rgba(0,0,0,.35)}
+
+footer{background:var(--deep);color:var(--stone);padding:60px 0 34px;font-size:13.5px}
+.f-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+footer img{height:84px;width:auto}
+footer .tag{font-family:var(--serif);font-size:22px;color:var(--cream);font-style:italic;margin-top:14px}
+footer nav{display:grid;grid-template-columns:auto auto;gap:8px 40px}
+footer nav a:hover{color:var(--cream)}
+.f-bottom{margin-top:40px;padding-top:20px;border-top:1px solid rgba(243,240,232,.12);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;opacity:.7}
+
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px -8px rgba(0,0,0,.4);transition:.25s}
+.wa-float:hover{transform:scale(1.06)}
+.wa-float svg{width:30px;height:30px}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* mobile */
+.drawer{position:fixed;inset:0;z-index:70;background:var(--deep);color:var(--cream);display:flex;flex-direction:column;padding:24px;transform:translateX(100%);transition:.35s}
+.drawer.open{transform:none}
+.drawer .top{display:flex;justify-content:space-between;align-items:center}
+.drawer .top img{height:46px}
+.drawer nav{display:flex;flex-direction:column;gap:6px;margin-top:50px}
+.drawer nav a{font-family:var(--serif);font-size:38px;padding:4px 0}
+.drawer .btn{margin-top:auto;justify-content:center}
+
+@media (max-width:980px){
+  section{padding:84px 0}
+  nav.main{display:none}
+  .menu-btn{display:grid;place-items:center}
+  .pillars .grid{grid-template-columns:1fr}
+  .pillar{border-right:0;border-bottom:1px solid rgba(243,240,232,.14);padding:28px 4px}
+  .hol-head,.tech-grid,.about-grid,.book-grid,.contact-grid,.giftcard{grid-template-columns:1fr;gap:40px}
+  .hol-photo{justify-self:start;max-width:100%;aspect-ratio:4/3;border-radius:160px 160px var(--r) var(--r)}
+  .exp-grid{grid-template-columns:1fr 1fr}
+  .exp,.exp:nth-child(4),.exp:nth-child(5){grid-column:span 1}
+  .exp:nth-child(5){grid-column:1/-1}
+  .packs{grid-template-columns:1fr}
+  .cat-intro{grid-template-columns:1fr}
+  .cat-visual{position:relative;top:0;aspect-ratio:16/9}
+    .celluma{grid-template-columns:1fr;gap:40px;margin-bottom:80px}
+  .cel-photo{max-width:520px}
+  .cel-photo .float{right:14px;bottom:14px;padding:12px 14px}
+  .cel-photo .float b{font-size:28px}
+}
+@media (max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:0 20px}
+  .hero{padding-bottom:56px}
+  .hero p{font-size:15.5px}
+  .exp-grid{grid-template-columns:1fr}
+  .exp:nth-child(5){grid-column:auto}
+  .pack{grid-template-columns:1fr}
+  .pack .ph{aspect-ratio:16/9}
+  .svc-list{grid-template-columns:1fr}
+  .mv{grid-template-columns:1fr}
+  form.book{grid-template-columns:1fr;padding:24px 20px}
+  .about-photo .stamp{left:12px;top:-30px;width:96px;height:96px}
+  .about-photo .stamp img{width:48px}
+  .tech-list{grid-template-columns:1fr}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;margin-left:-20px;margin-right:-20px;padding:0 20px 16px;scrollbar-width:none}
+  .tab{flex:none}
+  .map,.map iframe{min-height:340px}
+  footer nav{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="leaf" viewBox="0 0 100 130"><path d="M50 4C30 22 8 44 8 72c0 24 19 40 42 40s42-16 42-40C92 44 70 22 50 4Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M50 26v100M50 52l-14-12M50 52l14-12M50 76l-22-20M50 76l22-20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.5h-.01a9.43 9.43 0 0 1-4.8-1.32l-.35-.2-3.57.93.96-3.48-.23-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.24 9.44-9.44 9.44Zm8.04-17.48A11.3 11.3 0 0 0 12.04.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.95 1.52 5.67L.58 23.62l6.03-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.26 0 11.36-5.1 11.36-11.36 0-3.03-1.18-5.89-3.33-8.03Z"/></symbol>
+  <symbol id="gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M3 12h18M12 8v13M12 8S10.5 3.5 7.8 4.2C5.5 4.8 6.6 8 9 8M12 8s1.5-4.5 4.2-3.8C18.5 4.8 17.4 8 15 8"/></g></symbol>
+</svg>
+
+<header id="top">
+  <div class="wrap bar">
+    <a href="#inicio" class="brand" aria-label="Forét Clinical Spa — inicio">
+      <img class="l-light" src="img/logo-light.png" alt="Forét Clinical Spa">
+      <img class="l-dark" src="img/logo-dark.png" alt="Forét Clinical Spa">
+    </a>
+    <nav class="main">
+      <a href="#temporada" data-promo>Temporada</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#tecnologia">Tecnología</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#agendar" class="btn btn-primary">Agendar cita</a>
+    </nav>
+    <button class="menu-btn" aria-label="Abrir menú" onclick="drawer(true)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M9 17h12"/></svg></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="top"><img src="img/logo-light.png" alt="Forét Clinical Spa"><button class="menu-btn" style="display:grid;color:var(--cream)" aria-label="Cerrar menú" onclick="drawer(false)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <nav onclick="drawer(false)">
+    <a href="#temporada" data-promo>Holiday Edit</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#tecnologia">Tecnología</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a href="#agendar" class="btn btn-light" onclick="drawer(false)">Agendar cita</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <img src="img/hero.jpg" alt="Tratamiento facial en Forét Clinical Spa" fetchpriority="high">
+  <div class="wrap">
+    <a href="#temporada" class="promo-pill" data-promo><b>Holiday Edit</b> Promociones de hasta 20% · hasta el 31 de diciembre</a>
+    <p class="eyebrow">Clinical Spa · Chimaltenango</p>
+    <h1>La ciencia detrás <em>de la belleza</em></h1>
+    <p>Diagnóstico inteligente, protocolos personalizados y seguimiento para que cada visita se traduzca en progreso real, medible y sostenido.</p>
+    <div class="ctas">
+      <a href="#agendar" class="btn btn-light"><svg><use href="#wa"/></svg> Agenda tu cita</a>
+      <a href="#servicios" class="btn btn-ghost">Ver tratamientos</a>
+    </div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section class="pillars">
+  <div class="wrap grid">
+    <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg><div><h3>Ciencia bajo tu piel</h3><p>Ingredientes activos con respaldo y protocolos diseñados según el diagnóstico de tu piel.</p></div></div>
+    <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="4.5"/></svg><div><h3>Tecnología de vanguardia</h3><p>Fototerapia Celluma, IPL, radiofrecuencia, cavitación, hidrafacial y microagujas.</p></div></div>
+    <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 21s-7.5-4.4-9.3-9.2C1.4 8.4 3.6 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.7 0 5.9 3.9 4.6 7.3C19.5 16.6 12 21 12 21Z"/></svg><div><h3>Cuidado personalizado</h3><p>Cada visita comienza escuchándote, con un plan y seguimiento hecho a tu medida.</p></div></div>
+  </div>
+</section>
+
+<!-- HOLIDAY -->
+<section class="holiday" id="temporada" data-promo>
+  <svg class="leaf-bg" viewBox="0 0 100 130"><use href="#leaf"/></svg>
+  <div class="wrap">
+    <div class="hol-head reveal">
+      <div>
+        <p class="eyebrow">Promociones de temporada</p>
+        <h2>The Holiday <span>Beauty Edit</span></h2>
+        <p><strong style="font-weight:500">¡Darse un regalito es amor propio!</strong> Creamos experiencias exclusivas para que luzcas tu piel, trabajes en tus objetivos corporales y disfrutes de un momento especial antes de terminar este 2026.</p>
+        <p class="validity"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Válidas del 1 de noviembre al 31 de diciembre de 2026 · <span id="countdown"></span></p>
+      </div>
+      <div class="hol-photo"><img src="img/holiday.jpg" alt="The Holiday Beauty Edit de Forét" loading="lazy"></div>
+    </div>
+
+    <div class="exp-grid" id="expGrid"></div>
+
+    <div class="packs" id="packs"></div>
+
+    <div class="giftcard reveal">
+      <img src="img/gift.jpg" alt="Gift card de Forét Clinical Spa" loading="lazy">
+      <div>
+        <p class="eyebrow">Gift cards disponibles</p>
+        <h3>Obsequia una experiencia</h3>
+        <p>Este año regala belleza, relajación y bienestar. Sorprende a esa persona especial con un certificado de regalo Forét: elige el monto o cualquier servicio de nuestro portafolio o promociones de temporada.</p>
+        <button class="btn btn-light" onclick="book('Gift card / Certificado de regalo')"><svg><use href="#gift"/></svg> Pedir mi gift card</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="servicios">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow">Portafolio de servicios</p><h2>Tratamientos para <em>piel, cuerpo y mente</em></h2></div>
+      <p class="lead">Precios en quetzales. Algunos protocolos están sujetos a evaluación previa; te orientamos por WhatsApp antes de tu cita.</p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="cat-intro">
+      <div class="cat-visual"><img id="catImg" src="img/faciales.jpg" alt=""><div class="cap"><h3 id="catTitle"></h3><p id="catSub"></p></div></div>
+      <div class="svc-list" id="svcList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH -->
+<section class="tech" id="tecnologia">
+  <div class="wrap">
+  <div class="celluma" id="celluma">
+    <div class="cel-photo reveal">
+      <img src="img/celluma.jpg" alt="Equipo de fototerapia Celluma en Forét Clinical Spa: luz roja 640 nm, luz azul 465 nm e infrarrojo 880 nm" loading="lazy" width="1000" height="1250">
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Fototerapia LED · Celluma</p>
+      <p class="award"><b>+40</b> premios a nivel mundial</p>
+      <h2>Activa tus células <em>en 30 minutos</em></h2>
+      <p class="lead">Celluma combina tres longitudes de onda que trabajan en capas distintas de la piel. La integramos en nuestros protocolos faciales, corporales y de recuperación.</p>
+      <div class="lights">
+        <div class="light red"><span class="dot"><svg viewBox="0 0 30 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 9c2.5-8 4.5-8 7 0s4.5 8 7 0 4.5-8 7 0 4.5 8 7 0"/></svg></span><div><h3>Luz roja <small>640 nm</small></h3><p>Incrementa la producción de elastina y colágeno, reduce la apariencia de líneas finas y arrugas, mejora luminosidad, tono y textura, y promueve la cicatrización.</p></div></div>
+        <div class="light blue"><span class="dot"><svg viewBox="0 0 30 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 9c1.5-8 3-8 4.5 0s3 8 4.5 0 3-8 4.5 0 3 8 4.5 0 3-8 4.5 0 3 8 4.5 0"/></svg></span><div><h3>Luz azul <small>465 nm</small></h3><p>Disminuye las bacterias causantes del acné y desinflama las lesiones. Regula la producción de sebo y mejora la luminosidad, el tono y la textura de la piel.</p></div></div>
+        <div class="light ir"><span class="dot"><svg viewBox="0 0 30 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 9h5l1.5-5 2 10 2-14 2 18 2-16 2 12 2-8 1.5 3H29"/></svg></span><div><h3>Infrarrojo <small>880 nm</small></h3><p>Reduce la inflamación y mejora la circulación y oxigenación de la piel. Alivia el dolor muscular, articular y lumbar, y disminuye la rigidez muscular.</p></div></div>
+      </div>
+      <div class="cel-uses"><span>Acné</span><span>Rosácea</span><span>Rejuvenecimiento</span><span>Cicatrización</span><span>Dolor muscular</span></div>
+      <button class="btn btn-primary" onclick="book('Fototerapia Celluma')"><svg><use href="#wa"/></svg> Agendar sesión Celluma</button>
+    </div>
+  </div>
+  </div>
+  <div class="wrap tech-grid">
+    <div class="reveal">
+      <p class="eyebrow">Tecnología</p>
+      <h2>Más tecnología <em>de vanguardia</em></h2>
+      <p class="lead">Equipos que complementan nuestros protocolos faciales y corporales para resultados visibles y duraderos.</p>
+    </div>
+    <div class="tech-list reveal">
+      <div class="ti"><span class="n">01</span><div><h3>Ultra cavitación</h3><p>Ondas de ultrasonido de baja frecuencia que ayudan a romper los adipocitos para su eliminación natural.</p></div></div>
+      <div class="ti"><span class="n">02</span><div><h3>Radiofrecuencia</h3><p>Calor controlado en capas profundas que estimula colágeno y elastina para mayor firmeza.</p></div></div>
+      <div class="ti"><span class="n">03</span><div><h3>Vacumterapia y maderoterapia</h3><p>Estimulan la circulación y el drenaje linfático, mejorando la apariencia de la piel y la celulitis.</p></div></div>
+      <div class="ti"><span class="n">04</span><div><h3>Luz pulsada intensa (IPL)</h3><p>Para fotodepilación y para disminuir la rojez crónica en pieles con rosácea.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="nosotros">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <p class="eyebrow">Sobre Forét</p>
+      <h2>Un oasis de bienestar <em>en Chimaltenango</em></h2>
+      <p class="lead">En Forét unimos el conocimiento clínico con un espacio sereno para que cuidarte se sienta como un ritual, no como un trámite. Cada protocolo comienza con un diagnóstico y continúa con seguimiento.</p>
+      <div class="mv">
+        <div><h3>Misión</h3><p>Transformar el bienestar en hábito: una piel más sana, un cuerpo más ligero y una mente más tranquila.</p></div>
+        <div><h3>Visión</h3><p>Ser un oasis de bienestar, cuidado y relajación donde la belleza solamente refleje nuestro estado interior.</p></div>
+      </div>
+      <p class="promise">Nuestra promesa de valor: diagnóstico inteligente + protocolos personalizados + seguimiento.</p>
+    </div>
+    <div class="about-photo reveal">
+      <img src="img/room.jpg" alt="Sala de tratamiento serena con luz natural" loading="lazy">
+      <div class="stamp"><img src="img/logo-dark.png" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="agendar">
+  <svg class="leaf-bg" viewBox="0 0 100 130"><use href="#leaf"/></svg>
+  <div class="wrap book-grid">
+    <div class="reveal">
+      <p class="eyebrow">Agenda tu cita</p>
+      <h2>Regálate una pausa. <em>Nosotros nos ocupamos del resto.</em></h2>
+      <p class="lead">Completa el formulario y te llevaremos a WhatsApp con tu solicitud lista para enviar. Confirmamos disponibilidad a la brevedad.</p>
+      <div class="steps">
+        <div><b>1</b><p>Elige tu tratamiento, el día y la hora que prefieres.</p></div>
+        <div><b>2</b><p>Envía el mensaje que se genera en WhatsApp.</p></div>
+        <div><b>3</b><p>Te confirmamos tu cita. Atendemos de lunes a sábado, 8:00 AM a 5:00 PM.</p></div>
+      </div>
+    </div>
+    <form class="book reveal" id="bookForm" novalidate>
+      <div class="field"><label for="fName">Nombre completo</label><input id="fName" autocomplete="name" placeholder="Tu nombre"><span class="err">Escribe tu nombre.</span></div>
+      <div class="field"><label for="fPhone">Teléfono</label><input id="fPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="5555-5555"><span class="err">Escribe un número de 8 dígitos.</span></div>
+      <div class="field full"><label for="fService">Tratamiento</label><select id="fService"></select><span class="err">Elige un tratamiento.</span></div>
+      <div class="field"><label for="fDate">Fecha preferida</label><input id="fDate" type="date"><span class="err" id="dateErr">Elige una fecha de lunes a sábado.</span></div>
+      <div class="field"><label for="fTime">Hora preferida</label><select id="fTime"></select><span class="err">Elige una hora.</span></div>
+      <div class="field full"><label for="fNotes">Comentarios (opcional)</label><textarea id="fNotes" placeholder="Cuéntanos tu objetivo, si es tu primera visita o si tienes alguna condición en la piel."></textarea></div>
+      <button type="submit" class="btn"><svg><use href="#wa"/></svg> Enviar solicitud por WhatsApp</button>
+      <p class="fine">Se abrirá WhatsApp con tu mensaje para el 5227-2915. Tu cita queda confirmada cuando te respondamos.</p>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contacto">
+  <div class="wrap">
+    <div class="sec-head reveal"><div><p class="eyebrow">Visítanos</p><h2>Te esperamos <em>en Chimaltenango</em></h2></div></div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="info">
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><h3>Dirección</h3><p>7ma calle, Quinta Los Aposentos, zona 1, Chimaltenango. Frente al Estadio Municipal.</p></div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><h3>Horario</h3><p>Lunes a sábado · 8:00 AM a 5:00 PM</p></div></div>
+          <div class="row"><svg><use href="#wa"/></svg><div><h3>WhatsApp</h3><a href="https://wa.me/50252272915" target="_blank" rel="noopener">5227-2915</a></div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><div><h3>Teléfono fijo</h3><a href="tel:+50277772567">7777-2567</a></div></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><h3>Correo</h3><a href="mailto:foretclinicalspa@gmail.com">foretclinicalspa@gmail.com</a></div></div>
+        </div>
+        <div class="socials">
+          <a href="https://www.instagram.com/foretclinicalspa" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/share/1FWqrQRBSE/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3Z"/></svg></a>
+          <a href="https://www.tiktok.com/@foretclinicalspa" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v2.6c-1.4.1-2.6-.3-3.9-1.1v5.6c0 6.9-7.6 9.1-10.6 4.1-2-3.2-.8-8.9 5.6-9.1v2.7c-.5.1-1 .2-1.4.4-1.4.5-2.2 1.4-2 3 .4 3.1 6.1 4 5.6-2V3h2.8Z"/></svg></a>
+        </div>
+      </div>
+      <div class="map reveal">
+        <div class="map-ph" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#E7E2D4"/><g fill="none" stroke="#cfc7b2" stroke-width="10"><path d="M-20 90 L420 60"/><path d="M-20 210 L420 240"/><path d="M120 -20 L160 320"/><path d="M290 -20 L250 320"/></g><g fill="none" stroke="#ddd6c4" stroke-width="4"><path d="M-20 150 L420 150"/><path d="M60 -20 L40 320"/><path d="M350 -20 L370 320"/></g><rect x="175" y="165" width="70" height="40" rx="6" fill="#d5dcc6"/><text x="210" y="189" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="9" fill="#5B6B45">ESTADIO</text></svg><span class="pin"><svg viewBox="0 0 100 130"><use href="#leaf"/></svg></span><p>7ma calle, Quinta Los Aposentos, zona 1<br>Chimaltenango · Frente al Estadio Municipal</p></div>
+        <a class="btn btn-primary" href="https://share.google/udLtiTTQWRVOPDfBp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m3 11 18-8-8 18-2-8-8-2Z"/></svg> Cómo llegar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div><img src="img/logo-light.png" alt="Forét Clinical Spa"><p class="tag">La ciencia detrás de la belleza</p></div>
+      <nav>
+        <a href="#temporada" data-promo>Holiday Edit</a><a href="#servicios">Servicios</a>
+        <a href="#tecnologia">Tecnología</a><a href="#nosotros">Nosotros</a>
+        <a href="#agendar">Agendar cita</a><a href="#contacto">Contacto</a>
+      </nav>
+      <div><p>Lun – Sáb · 8:00 AM – 5:00 PM</p><p>WhatsApp 5227-2915 · Tel. 7777-2567</p><p>Chimaltenango, Guatemala</p></div>
+    </div>
+    <div class="f-bottom"><span>© <span id="yr"></span> Forét Clinical Spa. Todos los derechos reservados.</span><span>Precios en quetzales, sujetos a cambio sin previo aviso.</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/50252272915?text=Hola%20For%C3%A9t%20Clinical%20Spa%20%F0%9F%8C%BF%20Quisiera%20informaci%C3%B3n%20para%20agendar%20una%20cita." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+const im = k => `img/${k}.jpg`; /*IMGMAP*/
+const WA = "50252272915";
+const PROMO_END = new Date("2027-01-01T00:00:00-06:00");
+const promoActive = Date.now() < PROMO_END.getTime();
+
+/* ---------- Holiday Beauty Edit ---------- */
+const EXPERIENCES = [
+  {n:"01",name:"Glass Skin Experience",tags:"Hidratación · Luminosidad · Textura",img:"glass",was:"Q500",now:"Q425",off:"15%",save:"Ahorro Q75",
+   with:"Con ácido hialurónico, agua termal, niacinamida, vitamina C y ceramidas.",
+   inc:"Hydrafacial, peeling ultrasónico, hydrajet, ultrasonido y mascarilla hidroplástica.",
+   obj:"Favorecer la limpieza, hidratación profunda, luminosidad del rostro y calidad de piel."},
+  {n:"02",name:"Salmon DNA Renewal",tags:"Renovación · Luminosidad · Firmeza",img:"salmon",was:"Q550",now:"Q495",off:"10%",save:"Ahorro Q55",
+   with:"Con PDRN de salmón.",gift:"De cortesía: una sesión de fotobiomodulación Celluma",
+   inc:"Microagujas + PDRN de salmón.",
+   obj:"Regeneración celular, atenuar líneas de expresión, mejorar calidad de piel y firmeza."},
+  {n:"03",name:"Body Contour Program",tags:"Reducción · Definición · Firmeza",img:"contour",was:"Q1,500",now:"Q1,275",off:"15%",save:"Ahorro Q225",
+   with:"Con cavitación, vacumterapia y radiofrecuencia.",gift:"De cortesía: un facial express",
+   inc:"8 sesiones de cavitación, 8 de vacumterapia, 8 de drenaje linfático y 8 de radiofrecuencia. 1 área a elegir.",
+   obj:"Reducir grasa localizada, definir el contorno corporal y combatir la flacidez."},
+  {n:"04",name:"Smooth Skin Experience",tags:"Depilación · Suavidad · Uniformidad",img:"smooth",was:"Q1,500",now:"Q1,350",off:"10%",save:"Ahorro Q150",
+   with:"Fotodepilación con luz pulsada intensa (IPL).",gift:"De cortesía: un gel de aloe",
+   inc:"10 sesiones en área pequeña, 10 en área mediana y 10 en área grande.",
+   obj:"Eliminar vello no deseado, combatir vellos encarnados y foliculitis."},
+  {n:"05",name:"Relax & Glow",tags:"Relajación · Cuidado · Wellness",img:"relax",was:"Q750",now:"Q600",off:"20%",save:"Ahorro Q150",
+   with:"Con aromaterapia, musicoterapia y fototerapia.",
+   inc:"Masaje relajante de 45 min + facial express + manos de seda.",
+   obj:"Relajación y descontracturación muscular; limpieza, hidratación y renovación de rostro y manos."}
+];
+const PACKS = [
+  {name:"The Ultimate Skin Duo",img:"duo",now:"Q750",was:"Q1,050",save:"Ahorras Q300",
+   desc:"Glass Skin Experience + Salmon DNA Renewal. Dos protocolos que se complementan: hidratación profunda y renovación celular. El ideal para lucir una piel sana y luminosa en tus eventos de fin de año.",
+   list:["Glass Skin Experience","Salmon DNA Renewal"]},
+  {name:"Relax & Glow for Two",img:"two",now:"Q950",was:"Q1,200",save:"Ahorras Q250",
+   desc:"Dos experiencias completas Relax & Glow. Ideal para compartir o regalar a tu persona favorita. Cada persona recibe:",
+   list:["1 masaje relajante de 45 min","1 facial express","1 tratamiento manos de seda"]}
+];
+
+/* ---------- Portafolio ---------- */
+const CATS = [
+ {id:"faciales",label:"Faciales",img:"faciales",sub:"Limpieza, hidratación, acné, rosácea y anti edad",items:[
+  {k:"Limpieza",name:"Peeling Ultrasónico",d:"Limpieza suave con espátula de metal quirúrgico que emite ultrasonido; favorece la extracción de puntos negros y células muertas.",p:[["Q250"]]},
+  {k:"Limpieza",name:"Limpieza Profunda",d:"Para pieles ocluidas con puntos negros y espinillas, o sin rutina de cuidado. Incorpora microdermoabrasión para promover la regeneración celular.",p:[["Q375"]]},
+  {k:"Limpieza",name:"Hydrapeel",d:"Limpieza profunda para pieles normales o secas que mantiene la barrera protectora equilibrada mientras hidrata y revitaliza.",p:[["Q300"]]},
+  {k:"Hidratación",name:"Facial VitaGlow",d:"Para piel normal o grasa, desvitalizada, opaca y con manchas. Aporta luminosidad, hidratación profunda y atenúa pigmentaciones.",inc:["Vitamina C","Ácido hialurónico","Tripéptidos"],p:[["Q475","individual"],["Q1,200","paquete de 3 sesiones"]]},
+  {k:"Hidratación",name:"Facial HydraCare",d:"Para pieles secas, deshidratadas y ultrasensibles, incluida la rosácea. Restaura la barrera cutánea con oligoelementos.",inc:["Complejo vitamínico","Ácido hialurónico","Silicio"],p:[["Q475","individual"],["Q1,200","paquete de 3 sesiones"]]},
+  {k:"Hidratación · Premium",name:"Facial GlassSkin",d:"Inspirado en la cosmética coreana para lograr el clásico “glow coreano”. Para todo tipo de piel.",inc:["Agua termal","Ácido hialurónico","Ceramidas","Hidrafacial","Ultrasonido","Crioterapia","Fotobiomodulación"],p:[["Q500","individual"],["Q1,350","paquete de 3 sesiones"]]},
+  {k:"Acné / Piel grasa",name:"Facial Purifying",d:"Para pieles grasas y asfícticas con tendencia al acné. Limpia a profundidad y disminuye la producción de sebo y la proliferación de bacterias.",inc:["Centella asiática","Ácido salicílico","Bardana y árbol de té"],p:[["Q450","individual"],["Q1,150","paquete de 3 sesiones"]]},
+  {k:"Acné · Peeling",name:"Peeling Soft Glow",d:"Peeling liposomado de bajo porcentaje, cada 10 a 15 días. Sujeto a evaluación previa.",note:"Por la compra del paquete recibe de regalo una limpieza profunda.",p:[["Q1,500","protocolo de 5 sesiones"]]},
+  {k:"Acné · Peeling",name:"Peeling Forét Care",d:"Peeling a base de ácido salicílico al 10–30% para acné severo, cada 20 a 30 días. Sujeto a evaluación previa.",note:"Por la compra del paquete recibe de regalo una limpieza profunda.",p:[["Q450","individual"],["Q1,000","paquete de 3 sesiones"]]},
+  {k:"Acné · Programa",name:"Tratamiento Acne Reset",d:"Programa para tratar el acné en sus diferentes etapas así como sus secuelas.",inc:["1 facial Purifying","2 peelings Forét Care","2 sesiones de microagujas","3 sesiones de Celluma"],p:[["Q1,900","programa completo"]]},
+  {k:"Rosácea / Piel sensible",name:"Tratamiento Sensilis",d:"Para pieles con la barrera protectora comprometida: rojez difusa, ultrasensibilidad o rosácea. Requiere seguir la frecuencia indicada y una rutina estricta en casa.",inc:["2 faciales HydraCare","4 sesiones de IPL","4 sesiones de Celluma"],p:[["Q1,200","protocolo completo"]]},
+  {k:"Piel madura",name:"Facial Black Diamond",d:"Para pieles maduras con flacidez y pérdida de volumen. Mejora arrugas y líneas de expresión y aporta vitalidad y luminosidad. Microagujas o RF opcionales.",inc:["Diamante negro","Trufa negra","Progerin TT-2"],note:"Por la compra del paquete recibe de regalo una limpieza profunda.",p:[["Q650","individual"],["Q1,600","paquete de 3 sesiones"]]},
+  {k:"Piel madura · Programa",name:"Tratamiento Golden Face",wide:1,d:"Rejuvenecimiento facial para arrugas finas, flacidez, pérdida de volumen y pigmentos superficiales. Estimula la producción de colágeno y elastina.",inc:["1 facial Black Diamond","4 sesiones de Celluma","4 sesiones de microagujas","4 sesiones de radiofrecuencia"],p:[["Q2,500","tratamiento completo"]]}
+ ]},
+ {id:"corporales",label:"Corporales",img:"corporales",sub:"Cada paquete corporal incluye 8 sesiones por área",items:[
+  {k:"Corporal · 8 sesiones",name:"Reducción de medidas",d:"Disminuye el panículo adiposo y la flacidez, y mejora el contorno corporal. Áreas: brazos, abdomen, laterales, espalda, muslos o flancos.",p:[["Q1,500","por área"]]},
+  {k:"Corporal · 8 sesiones",name:"Celulitis",d:"Favorece la vasodilatación movilizando toxinas y lípidos. Áreas: brazos, abdomen, laterales, espalda baja, muslos, flancos o glúteos.",p:[["Q1,500","por área"]]},
+  {k:"Corporal · 8 sesiones",name:"Flacidez",d:"Estimula nuevas fibras de colágeno para retraer el tejido. Áreas: brazos, abdomen, laterales, espalda, piernas o glúteos.",p:[["Q1,000","por área"]]},
+  {k:"Corporal · 8 sesiones",name:"Levantamiento de glúteos",d:"Moviliza y reubica la grasa, mejorando el contorno y definiendo el área de glúteos.",p:[["Q1,200"]]},
+  {k:"Corporal · 8 sesiones",name:"Piernas cansadas",d:"Mejora la circulación en piernas, disminuye el riesgo de telangiectasias y la retención de líquidos.",p:[["Q1,500"]]},
+  {k:"Corporal",name:"Limpieza profunda de espalda",d:"Elimina impurezas como espinillas y puntos negros y estimula la regeneración celular.",p:[["Q550"]]},
+  {k:"Corporal",name:"Manos de Seda",d:"Hidratación, humectación y renovación de la piel de las manos con ultrasonido, radiofrecuencia y fototerapia Celluma.",p:[["Q250"]]},
+  {k:"Corporal",name:"Despigmentación corporal",d:"Disminuye la pigmentación en cuello, axilas, rodillas y codos con activos despigmentantes y regeneradores.",p:[["Q700"]]},
+  {k:"Corporal · Programa",name:"Tratamiento para estrías",wide:1,d:"Protocolo integral para mejorar la apariencia de las estrías.",inc:["5 sesiones de radiofrecuencia","3 sesiones de microagujas","2 sesiones de mesoterapia","5 sesiones de Celluma"],p:[["Q2,500","programa completo"]]}
+ ]},
+ {id:"depilacion",label:"Fotodepilación",img:"depilacion",sub:"Ciclos de 10 sesiones por área con luz pulsada intensa",items:[
+  {k:"Área pequeña · 15 min",name:"Fotodepilación área pequeña",d:"Elige entre bigote, bozo, barba, orejas, axilas o dedos.",p:[["Q550","10 sesiones"]]},
+  {k:"Área mediana · 30 min",name:"Fotodepilación área mediana",d:"Elige entre línea de abdomen, media pierna, bikini, rostro, antebrazo o entrepierna.",p:[["Q750","10 sesiones"]]},
+  {k:"Área grande · 45 min",name:"Fotodepilación área grande",d:"Elige entre pierna completa, espalda, pecho, brazo completo o bikini brasileño.",p:[["Q1,200","10 sesiones"]]},
+  {k:"Paquete",name:"Fotodepilación paquete 3 áreas",d:"10 sesiones en cada área: 1 grande + 1 mediana + 1 pequeña. La frecuencia la determina la operadora (cada 20 días o cada mes).",p:[["Q1,500","3 áreas"]]}
+ ]},
+ {id:"relajacion",label:"Relajación",img:"relajacion",sub:"Rituales para soltar tensión y desconectar",items:[
+  {k:"Relajación · 1 hora",name:"Masaje relajante",d:"Diseñado para relajar y descontracturar los músculos, con aromaterapia y musicoterapia.",p:[["Q250","individual"],["Q1,000","paquete 5 sesiones"],["Q1,800","paquete 10 sesiones"]]},
+  {k:"Ritual",name:"Experiencia Forét",d:"Combina un masaje relajante, un facial express y un tratamiento especializado para manos, creando un ritual integral de cuidado y relajación.",p:[["Q500"]]}
+ ]}
+];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function renderPromos(){
+  if(!promoActive){ document.querySelectorAll("[data-promo]").forEach(e=>e.remove()); return; }
+  $("#expGrid").innerHTML = EXPERIENCES.map(e=>`
+    <article class="exp reveal">
+      <div class="ph"><img src="${im(e.img)}" alt="${esc(e.name)}" loading="lazy"><span class="badge">${e.off} de descuento</span><span class="num">${e.n}</span></div>
+      <div class="body">
+        <h3>${esc(e.name)}</h3><p class="tags">${e.tags}</p>
+        <div class="price-row"><span class="now">${e.now}</span><s>Antes ${e.was}</s><span class="save">${e.save}</span></div>
+        <p class="with">${esc(e.with)}</p>
+        ${e.gift?`<div class="gift-chip"><svg><use href="#gift"/></svg>${esc(e.gift)}</div>`:""}
+        <details><summary>Qué incluye</summary><b>Incluye</b><p>${esc(e.inc)}</p><b>Objetivo</b><p>${esc(e.obj)}</p></details>
+        <button class="btn btn-light" onclick="book('${esc(e.name)} (Holiday Edit ${e.now})')"><svg><use href="#wa"/></svg> Reservar</button>
+      </div>
+    </article>`).join("");
+  $("#packs").innerHTML = PACKS.map(p=>`
+    <article class="pack reveal">
+      <div class="ph"><img src="${im(p.img)}" alt="${esc(p.name)}" loading="lazy"></div>
+      <div class="body">
+        <p class="eyebrow">Paquete especial · Experiencia premium</p>
+        <h3>${esc(p.name)}</h3>
+        <div class="price-row"><span class="now">${p.now}</span><s>Valor regular ${p.was}</s><span class="save">${p.save}</span></div>
+        <p>${esc(p.desc)}</p>
+        <ul>${p.list.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>
+        <button class="btn btn-primary" onclick="book('${esc(p.name)} (Holiday Edit ${p.now})')">Reservar paquete</button>
+      </div>
+    </article>`).join("");
+  const days = Math.ceil((PROMO_END - Date.now())/864e5);
+  $("#countdown").textContent = days>1 ? `quedan ${days} días` : "¡último día!";
+}
+
+function renderTabs(){
+  $("#tabs").innerHTML = CATS.map((c,i)=>`<button class="tab${i?"":" on"}" role="tab" data-id="${c.id}">${c.label}</button>`).join("");
+  $("#tabs").addEventListener("click", e=>{ const b=e.target.closest(".tab"); if(b) showCat(b.dataset.id); });
+  showCat(CATS[0].id);
+}
+function showCat(id){
+  const c = CATS.find(x=>x.id===id);
+  document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on", t.dataset.id===id));
+  $("#catImg").src = im(c.img); $("#catImg").alt = c.label;
+  $("#catTitle").textContent = c.label; $("#catSub").textContent = c.sub;
+  $("#svcList").innerHTML = c.items.map(s=>`
+    <article class="svc${s.wide?" wide":""}">
+      <p class="k">${esc(s.k)}</p><h3>${esc(s.name)}</h3><p class="d">${esc(s.d)}</p>
+      ${s.inc?`<div class="inc">${s.inc.map(i=>`<span>${esc(i)}</span>`).join("")}</div>`:""}
+      ${s.note?`<p class="note">${esc(s.note)}</p>`:""}
+      <div class="foot">
+        <div class="prices">${s.p.map((p,i)=> i===0
+          ? `<span class="p">${p[0]}${p[1]?`<small>${p[1]}</small>`:""}</span>`
+          : `<span class="p2"><b>${p[0]}</b> ${p[1]}</span>`).join("")}</div>
+        <button class="link-btn" onclick="book('${esc(s.name)}')">Agendar →</button>
+      </div>
+    </article>`).join("");
+}
+
+/* ---------- Booking form ---------- */
+function fillSelects(){
+  let html = `<option value="">Selecciona un tratamiento…</option>`;
+  if(promoActive){
+    html += `<optgroup label="Holiday Beauty Edit (hasta 31 dic)">` +
+      EXPERIENCES.map(e=>`<option>${e.name} (Holiday Edit ${e.now})</option>`).join("") +
+      PACKS.map(p=>`<option>${p.name} (Holiday Edit ${p.now})</option>`).join("") +
+      `<option>Gift card / Certificado de regalo</option></optgroup>`;
+  }
+  CATS.forEach(c=>{ html += `<optgroup label="${c.label}">` + c.items.map(s=>`<option>${esc(s.name)}</option>`).join("") + `</optgroup>`; });
+  html += `<optgroup label="Otro"><option>Fototerapia Celluma</option><option>Evaluación / No estoy segura, necesito asesoría</option>${promoActive?"":"<option>Gift card / Certificado de regalo</option>"}</optgroup>`;
+  $("#fService").innerHTML = html;
+  const times=["8:00 AM","9:00 AM","10:00 AM","11:00 AM","12:00 PM","1:00 PM","2:00 PM","3:00 PM","4:00 PM"];
+  $("#fTime").innerHTML = `<option value="">Selecciona…</option>` + times.map(t=>`<option>${t}</option>`).join("");
+  const t=new Date(); t.setMinutes(t.getMinutes()-t.getTimezoneOffset());
+  $("#fDate").min = t.toISOString().slice(0,10);
+}
+function book(name){
+  const sel=$("#fService"); const opt=[...sel.options].find(o=>o.value===name||o.text===name);
+  if(opt) sel.value = opt.value || opt.text;
+  $("#agendar").scrollIntoView({behavior:"smooth"});
+  setTimeout(()=>$("#fName").focus({preventScroll:true}),700);
+}
+function setBad(el,bad,msg){ const f=el.closest(".field"); f.classList.toggle("bad",bad); if(msg) f.querySelector(".err").textContent=msg; return !bad; }
+$("#bookForm").addEventListener("submit", e=>{
+  e.preventDefault();
+  const name=$("#fName").value.trim(), phone=$("#fPhone").value.replace(/\D/g,""), svc=$("#fService").value,
+        date=$("#fDate").value, time=$("#fTime").value, notes=$("#fNotes").value.trim();
+  let ok=true;
+  ok = setBad($("#fName"), name.length<2) && ok;
+  ok = setBad($("#fPhone"), !(phone.length===8 || (phone.length===11 && phone.startsWith("502")))) && ok;
+  ok = setBad($("#fService"), !svc) && ok;
+  let dLabel="";
+  if(!date){ ok=setBad($("#fDate"),true,"Elige una fecha.") && ok; }
+  else{
+    const d=new Date(date+"T12:00:00"); const today=new Date(); today.setHours(0,0,0,0);
+    if(d.getDay()===0) ok=setBad($("#fDate"),true,"Los domingos no atendemos. Elige de lunes a sábado.") && ok;
+    else if(d<today) ok=setBad($("#fDate"),true,"Elige una fecha de hoy en adelante.") && ok;
+    else { setBad($("#fDate"),false); dLabel=d.toLocaleDateString("es-GT",{weekday:"long",day:"numeric",month:"long",year:"numeric"}); }
+  }
+  ok = setBad($("#fTime"), !time) && ok;
+  if(!ok){ document.querySelector(".field.bad input, .field.bad select")?.focus(); return; }
+  const msg = [
+    "Hola Forét Clinical Spa 🌿 Me gustaría agendar una cita.","",
+    `*Nombre:* ${name}`,
+    `*Teléfono:* ${$("#fPhone").value.trim()}`,
+    `*Tratamiento:* ${svc}`,
+    `*Fecha preferida:* ${dLabel}`,
+    `*Hora preferida:* ${time}`,
+    notes?`*Comentarios:* ${notes}`:"",
+    "","¿Me confirman disponibilidad? ¡Gracias!"
+  ].filter((l,i,a)=>!(l==="" && a[i-1]==="")).join("\n");
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+});
+document.querySelectorAll("#bookForm input, #bookForm select").forEach(el=>el.addEventListener("input",()=>el.closest(".field").classList.remove("bad")));
+
+/* ---------- UI ---------- */
+function drawer(open){ $("#drawer").classList.toggle("open",open); document.body.style.overflow=open?"hidden":""; }
+const hdr=$("header"); const onScroll=()=>hdr.classList.toggle("scrolled", scrollY>40); addEventListener("scroll",onScroll,{passive:true}); onScroll();
+$("#yr").textContent=new Date().getFullYear();
+
+renderPromos(); renderTabs(); fillSelects();
+/* Google Maps solo en el dominio publicado (en vistas previas lo bloquea la política de seguridad) */
+if(/(netlify\.app|foretclinicalspa\.com|localhost|127\.0\.0\.1)$/.test(location.hostname)){
+  const f=document.createElement("iframe"); f.title="Mapa de Forét Clinical Spa"; f.loading="lazy"; f.referrerPolicy="no-referrer-when-downgrade";
+  f.src="https://maps.google.com/maps?q=For%C3%A9t%20Clinical%20Spa%2C%20Chimaltenango%2C%20Guatemala&z=16&output=embed";
+  document.querySelector(".map").prepend(f);
+}
+const io=new IntersectionObserver(es=>es.forEach(x=>{ if(x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target);} }),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
